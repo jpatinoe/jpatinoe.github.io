@@ -42,19 +42,25 @@
   items:
     - title: Numerical Computation
       url: /files/NumericalComputation_2026_LectureNotes.pdf
-      meta: MATHS 270. Quadrature, numerical differentiation, differential equations and linear systems. PDF
+      meta: Quadrature, numerical differentiation, differential equations and linear systems. PDF
     - title: Mathematical Modelling
       url: /files/lecture-notes-765.pdf
-      meta: MATHS 765. Dimensional analysis, nondimensionalisation and dominant balance. PDF
+      meta: Dimensional analysis, nondimensionalisation and dominant balance. PDF
     - title: Methods in Applied Mathematics
       url: /files/lecture-notes-362.pdf
-      meta: MATHS 362. Asymptotic expansions and perturbation methods. PDF
+      meta: Asymptotic expansions and perturbation methods. PDF
 
 - id: recent
   title: Recently taught
   items:
+    - title: Differential Equations
+      meta: MATHS 260. University of Auckland
+      when: "2026"
     - title: Numerical Computation
       meta: MATHS 270. University of Auckland
+      when: "2026"
+    - title: Methods in Applied Mathematics
+      meta: MATHS 362. University of Auckland
       when: "2026"
     - title: Mathematical Modelling
       meta: MATHS 765. University of Auckland
