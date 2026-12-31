@@ -145,7 +145,6 @@ footer {
 footer .links { display: flex; flex-wrap: wrap; gap: 8px 32px; }
 footer a { text-decoration: none; border-bottom: 1px solid var(--rule); }
 footer a:hover { border-bottom-color: currentColor; }
-footer .note { grid-column: 2; margin: 24px 0 0; font-size: 14px; color: var(--ink-2); }
 
 /* ---------- Phones ---------- */
 @media (max-width: 719px) {
@@ -163,7 +162,6 @@ footer .note { grid-column: 2; margin: 24px 0 0; font-size: 14px; color: var(--i
   .eq .d { display: none; }
   .eq .t { font-size: 16px; }
   .group, footer { grid-template-columns: minmax(0, 1fr); }
-  footer .note { grid-column: 1; }
   .row { grid-template-columns: 88px minmax(0, 1fr) 20px; gap: 16px; }
   .thumb { width: 88px; height: 66px; }
   .thumb-logo svg { width: 60px; }
