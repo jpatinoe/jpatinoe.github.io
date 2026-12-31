@@ -13,6 +13,9 @@
 - id: experience
   title: Experience
   items:
+    - title: Research Support Specialist
+      meta: REANNZ, New Zealand’s national research and education network
+      when: 2027–
     - title: Professional Teaching Fellow
       meta: Department of Mathematics, University of Auckland. Lectured undergraduate and postgraduate courses, wrote lecture notes, co-designed a postgraduate modelling course and coordinated graduate teaching assistants
       when: 2025–26
@@ -30,11 +33,6 @@
       meta: University of Auckland, New Zealand
     - title: Master in Higher Education
       meta: University of Palermo, Argentina
-      # A quiet link: no arrow. The note is read out by screen readers only.
-      url: /files/Tesis_JuanPatino.pdf
-      quiet: true
-      hreflang: es
-      note: Master’s thesis, PDF in Spanish
     - title: BSc (Hons, First Class) in Mathematics
       meta: Victoria University of Wellington, New Zealand
 
