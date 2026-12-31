@@ -1,15 +1,5 @@
 # Sections of the CV page, in order. Projects lists the rows marked cv: true in projects.yml.
 
-- id: skills
-  title: Skills
-  items:
-    - title: Mathematics
-      meta: Dynamical systems, bifurcation analysis and numerical continuation, asymptotic and perturbation methods, numerical analysis and mathematical modelling
-    - title: Programming and software
-      meta: MATLAB, Julia, Python (pandas, Jupyter, FastAPI), C, AUTO-07p, SQLite, the Claude API, Git and GitHub, LaTeX
-    - title: Teaching and communication
-      meta: Course design, lecture notes, interactive teaching tools, coordinating teaching assistants, and talks and posters for specialist and general audiences
-
 - id: experience
   title: Experience
   items:
